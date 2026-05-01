@@ -10,8 +10,10 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "devv": "^1.0.1",
     "react": "^19.1.1",
     "react-dom": "^19.1.1",
+    "run": "^1.5.0",
     "zustand": "^5.0.8"
   },
   "devDependencies": {
